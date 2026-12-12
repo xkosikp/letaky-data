@@ -1,0 +1,55 @@
+{
+ "verzia": 1,
+ "vygenerovane": "2026-12-12T04:58:53+00:00",
+ "letaky": [
+  {
+   "id": "lidl_online-letak-platny-od-07-12-2026",
+   "obchod": "lidl",
+   "nazov": "Aktuálny leták",
+   "popis": "Platný od 07. 12. 2026",
+   "od": "2026-12-07",
+   "do": "2026-12-13",
+   "textZ": "pdf",
+   "stran": 112,
+   "subor": "letaky/lidl_online-letak-platny-od-07-12-2026.json",
+   "nahlad": "https://imgproxy.leaflets.schwarz/cuVmj9BRgRzfvk3f_DHGWkDV7wZx-P0HhxkNrOgtq9k/rs:fit:400:400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjQxNzEtYzk0OC03MzIxLWIwYTAtNzE5MzllZWRkYjM0L3BhZ2UtMDAxXzAzM2U5NjkzYmRjZjg4NDJmNDU2OGRjZGMyMTUxOWExLnBuZw.jpg"
+  },
+  {
+   "id": "lidl_online-letak-platny-od-14-12-2026",
+   "obchod": "lidl",
+   "nazov": "Leták OD PONDELKA",
+   "popis": "Platný od 14. 12. 2026",
+   "od": "2026-12-14",
+   "do": "2026-12-20",
+   "textZ": "pdf",
+   "stran": 115,
+   "subor": "letaky/lidl_online-letak-platny-od-14-12-2026.json",
+   "nahlad": "https://imgproxy.leaflets.schwarz/BpVkpAnEWf8TwYkSP8s_5am8wl_-QfVDsbVkk2dmNl4/rs:fit:400:400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjY1MzktMzk0ZC03YWMxLWIyOTktODM5MmY4Y2Y3NDMyL3BhZ2UtMDAxX2RiNGJjZTVmYzBiNTg5MmZjZjAwNjA2ZWExNjgzZjJiLnBuZw.jpg"
+  },
+  {
+   "id": "kaufland_SK_sk_KDZ_8820_SK50-LFT",
+   "obchod": "kaufland",
+   "nazov": "Kaufland",
+   "popis": "10.12.2026 - 16.12.2026",
+   "od": "2026-12-10",
+   "do": "2026-12-16",
+   "textZ": "pdf",
+   "stran": 86,
+   "subor": "letaky/kaufland_SK_sk_KDZ_8820_SK50-LFT.json",
+   "nahlad": "https://imgproxy.leaflets.schwarz/k_3iRnPC-bWTU5xohdsVR9iZoAnzIgFY8tUD8EAeGAw/rs:fit:400:400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjNjODMtMGE1My03ZWU3LTg1MGQtNjMxMmRmYmIzOWVlL3BhZ2UtMDFfYTIyNWQzN2UyZjM0N2MxZjM5MGQyZDdiMDliNTAwYzYucG5n.jpg"
+  },
+  {
+   "id": "billa_w50_2026",
+   "obchod": "billa",
+   "nazov": "Billa",
+   "popis": "Leták na 50. týždeň",
+   "od": "2026-12-09",
+   "do": "2026-12-15",
+   "textZ": "pdf",
+   "stran": 31,
+   "subor": "letaky/billa_w50_2026.json",
+   "nahlad": "https://view.publitas.com/64070/3592194/pages/fdb0ecc3-c10a-426c-a55a-cf0abefedb2c-at600.jpg"
+  }
+ ],
+ "chyby": []
+}
